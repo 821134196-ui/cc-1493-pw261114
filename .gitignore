@@ -32,3 +32,12 @@ test-results/
 *.sqlite3-shm
 *.sqlite3-journal
 !*.traineddata.gz
+
+# migrate-tree 本地演示/测试产物
+.demo-check/
+.migrate-demo/
+/migrate-tree/__pycache__/
+/tests/__pycache__/
+.pytest_cache/
+*.egg-info/
+build/

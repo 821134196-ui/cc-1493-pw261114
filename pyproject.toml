@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "migrate-tree"
+version = "1.0.0"
+description = "按源端链接组有序提交的本地文件树增量复制工具（硬链接感知、断点重扫恢复）"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "migrate-tree" }]
+# 仅使用 Python 标准库，无第三方依赖。
+dependencies = []
+
+[project.scripts]
+migrate-tree = "migrate_tree.cli:main"
+
+[tool.setuptools]
+packages = ["migrate_tree"]
+
+[tool.unittest]
+# 测试通过 `python3 -m unittest discover -s tests -t .` 运行，无需 pytest。
